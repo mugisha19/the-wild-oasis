@@ -55,7 +55,7 @@ export async function createEditCabin(newCabin, id) {
       "Cabin image could not be uploaded and the cabin was not created"
     );
   }
-  // return data;
+  return data;
 }
 
 export async function deleteCabin(id) {
